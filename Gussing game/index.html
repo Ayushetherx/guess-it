@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Guess It</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <div class="game">
+        <h1>🎯 Guess It!</h1>
+        <p>Guess a number between 1 and 100</p>
+
+        <form id="guessForm">
+    <input type="number" id="guess" placeholder="Enter your guess">
+    <button type="submit">Guess</button>
+        </form>
+
+        <h3 id="message">Good luck!</h3>
+        <p id="attempts">Attempts: 0</p>
+
+        <button onclick="restart()">Restart</button>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
